@@ -1,0 +1,411 @@
+{
+  "format": "docdb.v1",
+  "name": "university",
+  "created_at": "2026-12-25T00:06:47.713717+00:00",
+  "next_id": 27,
+  "collections": {
+    "students": {
+      "index_field": "group",
+      "documents": [
+        {
+          "name": "Иван",
+          "age": 19,
+          "group": "ИС-22",
+          "grades": {
+            "math": 5,
+            "cs": 5,
+            "db": 3
+          },
+          "address": {
+            "city": "Тюмень"
+          },
+          "active": false,
+          "_id": "doc_000002"
+        },
+        {
+          "name": "Мария",
+          "age": 20,
+          "group": "ПИ-21",
+          "grades": {
+            "math": 5,
+            "cs": 3,
+            "db": 4
+          },
+          "address": {
+            "city": "Новосибирск"
+          },
+          "active": true,
+          "_id": "doc_000003"
+        },
+        {
+          "name": "Дмитрий",
+          "age": 21,
+          "group": "ИС-21",
+          "grades": {
+            "math": 3,
+            "cs": 4,
+            "db": 5
+          },
+          "address": {
+            "city": "Тюмень"
+          },
+          "active": true,
+          "_id": "doc_000004"
+        },
+        {
+          "name": "Елена",
+          "age": 22,
+          "group": "ИС-22",
+          "grades": {
+            "math": 4,
+            "cs": 5,
+            "db": 3
+          },
+          "address": {
+            "city": "Москва"
+          },
+          "active": true,
+          "_id": "doc_000005"
+        },
+        {
+          "name": "Сергей",
+          "age": 23,
+          "group": "ПИ-21",
+          "grades": {
+            "math": 5,
+            "cs": 3,
+            "db": 4
+          },
+          "address": {
+            "city": "Казань"
+          },
+          "active": false,
+          "_id": "doc_000006"
+        },
+        {
+          "name": "Ольга",
+          "age": 24,
+          "group": "ИС-21",
+          "grades": {
+            "math": 3,
+            "cs": 4,
+            "db": 5
+          },
+          "address": {
+            "city": "Новосибирск"
+          },
+          "active": true,
+          "_id": "doc_000007"
+        },
+        {
+          "name": "Наталья",
+          "age": 19,
+          "group": "ПИ-21",
+          "grades": {
+            "math": 5,
+            "cs": 3,
+            "db": 4
+          },
+          "address": {
+            "city": "Москва"
+          },
+          "active": true,
+          "_id": "doc_000009"
+        },
+        {
+          "name": "Артём",
+          "age": 20,
+          "group": "ИС-21",
+          "grades": {
+            "math": 3,
+            "cs": 4,
+            "db": 5
+          },
+          "address": {
+            "city": "Казань"
+          },
+          "active": true,
+          "_id": "doc_000010"
+        },
+        {
+          "name": "Ирина",
+          "age": 21,
+          "group": "ИС-22",
+          "grades": {
+            "math": 4,
+            "cs": 5,
+            "db": 3
+          },
+          "address": {
+            "city": "Новосибирск"
+          },
+          "active": false,
+          "_id": "doc_000011"
+        },
+        {
+          "name": "Максим",
+          "age": 22,
+          "group": "ПИ-21",
+          "grades": {
+            "math": 5,
+            "cs": 3,
+            "db": 4
+          },
+          "address": {
+            "city": "Тюмень"
+          },
+          "active": true,
+          "_id": "doc_000012"
+        },
+        {
+          "name": "Екатерина",
+          "age": 23,
+          "group": "ИС-21",
+          "grades": {
+            "math": 3,
+            "cs": 4,
+            "db": 5
+          },
+          "address": {
+            "city": "Москва"
+          },
+          "active": true,
+          "_id": "doc_000013"
+        },
+        {
+          "name": "Никита",
+          "age": 24,
+          "group": "ИС-22",
+          "grades": {
+            "math": 4,
+            "cs": 5,
+            "db": 3
+          },
+          "address": {
+            "city": "Казань"
+          },
+          "active": true,
+          "_id": "doc_000014"
+        },
+        {
+          "name": "Павел",
+          "age": 19,
+          "group": "ИС-21",
+          "grades": {
+            "math": 3,
+            "cs": 4,
+            "db": 5
+          },
+          "address": {
+            "city": "Тюмень"
+          },
+          "active": false,
+          "_id": "doc_000016"
+        },
+        {
+          "name": "Алина",
+          "age": 20,
+          "group": "ИС-22",
+          "grades": {
+            "math": 4,
+            "cs": 5,
+            "db": 3
+          },
+          "address": {
+            "city": "Москва"
+          },
+          "active": true,
+          "_id": "doc_000017"
+        },
+        {
+          "name": "Роман",
+          "age": 21,
+          "group": "ПИ-21",
+          "grades": {
+            "math": 5,
+            "cs": 3,
+            "db": 4
+          },
+          "address": {
+            "city": "Казань"
+          },
+          "active": true,
+          "_id": "doc_000018"
+        },
+        {
+          "name": "Виктория",
+          "age": 22,
+          "group": "ИС-21",
+          "grades": {
+            "math": 3,
+            "cs": 4,
+            "db": 5
+          },
+          "address": {
+            "city": "Новосибирск"
+          },
+          "active": true,
+          "_id": "doc_000019"
+        },
+        {
+          "name": "Егор",
+          "age": 23,
+          "group": "ИС-22",
+          "grades": {
+            "math": 4,
+            "cs": 5,
+            "db": 3
+          },
+          "address": {
+            "city": "Тюмень"
+          },
+          "active": true,
+          "_id": "doc_000020"
+        },
+        {
+          "name": "Ксения",
+          "age": 24,
+          "group": "ПИ-21",
+          "grades": {
+            "math": 5,
+            "cs": 3,
+            "db": 4
+          },
+          "address": {
+            "city": "Москва"
+          },
+          "active": false,
+          "_id": "doc_000021"
+        },
+        {
+          "name": "Валерия",
+          "age": 19,
+          "group": "ИС-22",
+          "grades": {
+            "math": 4,
+            "cs": 5,
+            "db": 3
+          },
+          "address": {
+            "city": "Новосибирск"
+          },
+          "active": true,
+          "_id": "doc_000023"
+        },
+        {
+          "name": "Кирилл",
+          "age": 20,
+          "group": "ПИ-21",
+          "grades": {
+            "math": 5,
+            "cs": 3,
+            "db": 4
+          },
+          "address": {
+            "city": "Тюмень"
+          },
+          "active": true,
+          "_id": "doc_000024"
+        },
+        {
+          "name": "София",
+          "age": 21,
+          "group": "ИС-21",
+          "grades": {
+            "math": 3,
+            "cs": 4,
+            "db": 5
+          },
+          "address": {
+            "city": "Москва"
+          },
+          "active": true,
+          "_id": "doc_000025"
+        }
+      ]
+    },
+    "courses": {
+      "index_field": null,
+      "documents": [
+        {
+          "_id": "course_01",
+          "title": "Математический анализ",
+          "credits": 6,
+          "department": "ИТ"
+        },
+        {
+          "_id": "course_02",
+          "title": "Программирование на Python",
+          "credits": 5,
+          "department": "ИТ"
+        },
+        {
+          "_id": "course_03",
+          "title": "Структуры данных",
+          "credits": 4,
+          "department": "ИТ"
+        },
+        {
+          "_id": "course_04",
+          "title": "Базы данных",
+          "credits": 5,
+          "department": "ИТ"
+        },
+        {
+          "_id": "course_05",
+          "title": "Алгоритмы",
+          "credits": 5,
+          "department": "ИТ"
+        },
+        {
+          "_id": "course_06",
+          "title": "Операционные системы",
+          "credits": 4,
+          "department": "ИТ"
+        },
+        {
+          "_id": "course_07",
+          "title": "Компьютерные сети",
+          "credits": 4,
+          "department": "ИТ"
+        },
+        {
+          "_id": "course_08",
+          "title": "Веб-разработка",
+          "credits": 3,
+          "department": "Общий"
+        },
+        {
+          "_id": "course_09",
+          "title": "Тестирование ПО",
+          "credits": 3,
+          "department": "Общий"
+        },
+        {
+          "_id": "course_10",
+          "title": "Анализ данных",
+          "credits": 4,
+          "department": "ИТ"
+        },
+        {
+          "_id": "course_11",
+          "title": "Машинное обучение",
+          "credits": 5,
+          "department": "ИТ"
+        },
+        {
+          "_id": "course_12",
+          "title": "Английский язык",
+          "credits": 3,
+          "department": "Общий"
+        },
+        {
+          "title": "Практикум по СУБД",
+          "credits": 3,
+          "department": "ИТ",
+          "_id": "doc_000026"
+        }
+      ]
+    }
+  }
+}
